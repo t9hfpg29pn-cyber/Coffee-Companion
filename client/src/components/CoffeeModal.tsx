@@ -186,7 +186,7 @@ export function CoffeeModal({
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 bg-muted/20 p-5 rounded-2xl border border-border/50">
                   <div className="space-y-3">
                     <div className="flex justify-between items-center">
-                      <label className="text-sm font-bold text-foreground">Mein Rating</label>
+                      <label className="text-sm font-bold text-foreground">Hase Rating</label>
                       <span className="text-2xl font-serif text-primary">{formData.userRating}</span>
                     </div>
                     <input 
@@ -198,7 +198,7 @@ export function CoffeeModal({
                   </div>
                   <div className="space-y-3">
                     <div className="flex justify-between items-center">
-                      <label className="text-sm font-bold text-foreground">Frau Rating</label>
+                      <label className="text-sm font-bold text-foreground">Dodo Rating</label>
                       <span className="text-2xl font-serif text-accent">{formData.wifeRating}</span>
                     </div>
                     <input 
@@ -215,12 +215,12 @@ export function CoffeeModal({
                   <PillSelector 
                     value={formData.grindDegree} 
                     onChange={v => setFormData({...formData, grindDegree: v})}
-                    minLabel="Fein (1)" maxLabel="Grob (5)"
+                    minLabel="fein" maxLabel="grob"
                   />
                   <PillSelector 
                     value={formData.aromaProfile} 
                     onChange={v => setFormData({...formData, aromaProfile: v})}
-                    minLabel="Bitter (1)" maxLabel="Fruchtig (5)"
+                    minLabel="kräftig" maxLabel="fruchtig"
                   />
                 </div>
 

@@ -34,20 +34,20 @@ export function CoffeeCard({
         </h3>
         {coffee.pricePerKg && (
           <span className="inline-block text-xs font-semibold tracking-wide text-primary bg-primary/10 px-3 py-1 rounded-full">
-            {coffee.pricePerKg}
+            {coffee.pricePerKg.includes('€') ? coffee.pricePerKg : `${coffee.pricePerKg} €`}
           </span>
         )}
       </div>
       
       <div className="grid grid-cols-2 gap-4 mb-6">
         <div className="bg-muted/30 p-3 rounded-xl border border-border/50">
-          <div className="text-[10px] text-muted-foreground uppercase tracking-widest font-bold mb-1">Mein Rating</div>
+          <div className="text-[10px] text-muted-foreground uppercase tracking-widest font-bold mb-1">Hase Rating</div>
           <div className="text-3xl font-serif text-primary leading-none">
             {coffee.userRating}<span className="text-lg text-primary/50">/10</span>
           </div>
         </div>
         <div className="bg-muted/30 p-3 rounded-xl border border-border/50">
-          <div className="text-[10px] text-muted-foreground uppercase tracking-widest font-bold mb-1">Frau Rating</div>
+          <div className="text-[10px] text-muted-foreground uppercase tracking-widest font-bold mb-1">Dodo Rating</div>
           <div className="text-3xl font-serif text-accent leading-none">
             {coffee.wifeRating}<span className="text-lg text-accent/50">/10</span>
           </div>
@@ -58,7 +58,7 @@ export function CoffeeCard({
         <div className="flex items-center justify-between text-sm">
           <div className="flex items-center text-muted-foreground">
             <Droplets size={16} className="mr-2 opacity-70" />
-            <span>Mahlgrad</span>
+            <span>Mahlgrad (fein - grob)</span>
           </div>
           <div className="flex gap-1">
             {[1,2,3,4,5].map(i => (
@@ -69,7 +69,7 @@ export function CoffeeCard({
         <div className="flex items-center justify-between text-sm">
           <div className="flex items-center text-muted-foreground">
             <Wind size={16} className="mr-2 opacity-70" />
-            <span>Aroma</span>
+            <span>Aroma (kräftig - fruchtig)</span>
           </div>
           <div className="flex gap-1">
             {[1,2,3,4,5].map(i => (
